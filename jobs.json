@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-28T14:07:16.171Z",
+  "generated_at": "2026-11-29T14:09:44.275Z",
   "source": "ReliefWeb API (live) + DeepSeek structured extraction",
   "candidate_profile_loaded": true,
   "summary": {
     "analysed": 60,
     "displayed": 1,
     "hidden_hard_reject": 1,
-    "hidden_national_restriction": 2,
-    "hidden_low_score": 56,
+    "hidden_national_restriction": 1,
+    "hidden_low_score": 57,
     "excellent_matches": 0,
     "strong_matches": 0,
     "review_matches": 1,
@@ -15,8 +15,8 @@
     "best_match_today": "Global Fund Contract and Supply Chain Manager (World Vision)"
   },
   "hidden_breakdown": {
-    "Low match": 56,
-    "National-only": 2,
+    "Low match": 57,
+    "National-only": 1,
     "Internal/restricted recruitment": 1
   },
   "near_misses": [
