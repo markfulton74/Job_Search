@@ -1,34 +1,46 @@
 {
-  "generated_at": "2026-11-29T14:09:44.275Z",
+  "generated_at": "2026-11-30T16:51:09.124Z",
   "source": "ReliefWeb API (live) + DeepSeek structured extraction",
   "candidate_profile_loaded": true,
   "summary": {
     "analysed": 60,
-    "displayed": 1,
+    "displayed": 0,
     "hidden_hard_reject": 1,
     "hidden_national_restriction": 1,
-    "hidden_low_score": 57,
+    "hidden_low_score": 58,
     "excellent_matches": 0,
     "strong_matches": 0,
-    "review_matches": 1,
-    "average_score": 64,
-    "best_match_today": "Global Fund Contract and Supply Chain Manager (World Vision)"
+    "review_matches": 0,
+    "average_score": 0,
+    "best_match_today": null
   },
   "hidden_breakdown": {
-    "Low match": 57,
-    "National-only": 1,
-    "Internal/restricted recruitment": 1
+    "Low match": 58,
+    "Internal/restricted recruitment": 1,
+    "National-only": 1
   },
   "near_misses": [
     {
-      "title": "FLEET OFFICER_ MAIDUGURI",
-      "score": 34,
+      "title": "Procurement and Logistics Officer",
+      "score": 32,
       "reasons": [
-        "+ logistics manager",
         "+ transport",
-        "+ logistics",
+        "+ logistics (title)",
         "+ supply chain",
-        "+ fleet (title)"
+        "+ procurement (title)",
+        "+ fleet",
+        "+ warehousing",
+        "- finance",
+        "- education",
+        "- nutrition"
+      ]
+    },
+    {
+      "title": "Global Procurement Senior Associate",
+      "score": 23,
+      "reasons": [
+        "+ supply chain",
+        "+ procurement (title)"
       ]
     },
     {
@@ -39,39 +51,7 @@
         "+ international recruitment|internationall",
         "+ family (duty station|package)"
       ]
-    },
-    {
-      "title": "Regional Business Development Coordinator - Middle East",
-      "score": 15,
-      "reasons": [
-        "+ international recruitment|internationall"
-      ]
     }
   ],
-  "jobs": [
-    {
-      "title": "Global Fund Contract and Supply Chain Manager",
-      "org": "World Vision",
-      "country": "Central African Republic",
-      "url": "https://reliefweb.int/job/4240214/global-fund-contract-and-supply-chain-manager",
-      "posted": "2026-11-26T18:18:59+00:00",
-      "closing": "2026-12-07T00:00:00+00:00",
-      "category": "Logistics/Procurement",
-      "score": 64,
-      "verdict": {
-        "label": "Worth reviewing",
-        "tier": "review"
-      },
-      "reasons": [
-        "+ supply chain manager (title)",
-        "+ logistics",
-        "+ supply chain (title)",
-        "+ procurement",
-        "+ fleet",
-        "+ warehousing"
-      ],
-      "warnings": [],
-      "job_profile": null
-    }
-  ]
+  "jobs": []
 }
