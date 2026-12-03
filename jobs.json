@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-01T23:46:21.797Z",
+  "generated_at": "2026-12-03T04:53:33.060Z",
   "source": "ReliefWeb API (live) + DeepSeek structured extraction",
   "candidate_profile_loaded": true,
   "summary": {
     "analysed": 60,
     "displayed": 0,
-    "hidden_hard_reject": 3,
+    "hidden_hard_reject": 4,
     "hidden_national_restriction": 0,
-    "hidden_low_score": 57,
+    "hidden_low_score": 56,
     "excellent_matches": 0,
     "strong_matches": 0,
     "review_matches": 0,
@@ -15,8 +15,8 @@
     "best_match_today": null
   },
   "hidden_breakdown": {
-    "Low match": 57,
-    "Internal/restricted recruitment": 3
+    "Low match": 56,
+    "Internal/restricted recruitment": 4
   },
   "near_misses": [
     {
@@ -44,7 +44,7 @@
       ]
     },
     {
-      "title": "Global Procurement Senior Associate",
+      "title": "Rwanda Procurement Specialist",
       "score": 23,
       "reasons": [
         "+ supply chain",
