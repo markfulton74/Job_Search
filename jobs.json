@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T04:53:33.060Z",
+  "generated_at": "2026-12-04T05:57:08.515Z",
   "source": "ReliefWeb API (live) + DeepSeek structured extraction",
   "candidate_profile_loaded": true,
   "summary": {
     "analysed": 60,
     "displayed": 0,
-    "hidden_hard_reject": 4,
-    "hidden_national_restriction": 0,
+    "hidden_hard_reject": 2,
+    "hidden_national_restriction": 2,
     "hidden_low_score": 56,
     "excellent_matches": 0,
     "strong_matches": 0,
@@ -16,33 +16,10 @@
   },
   "hidden_breakdown": {
     "Low match": 56,
-    "Internal/restricted recruitment": 4
+    "National-only": 2,
+    "Internal/restricted recruitment": 2
   },
   "near_misses": [
-    {
-      "title": "Logistics Assistant / Driver – Асистент з питань закупівель та логістики/Водій – Kharkiv, Ukraine (National)",
-      "score": 26,
-      "reasons": [
-        "+ transport",
-        "+ logistics (title)",
-        "+ supply chain",
-        "+ procurement",
-        "+ fleet",
-        "- education"
-      ]
-    },
-    {
-      "title": "Logistics Assistant / Driver – Асистент з питань закупівель та логістики/Водій – Kyiv, Ukraine (National)",
-      "score": 26,
-      "reasons": [
-        "+ transport",
-        "+ logistics (title)",
-        "+ supply chain",
-        "+ procurement",
-        "+ fleet",
-        "- education"
-      ]
-    },
     {
       "title": "Rwanda Procurement Specialist",
       "score": 23,
