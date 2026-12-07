@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T14:24:07.786Z",
+  "generated_at": "2026-12-07T16:54:50.827Z",
   "source": "ReliefWeb API (live) + DeepSeek structured extraction",
   "candidate_profile_loaded": true,
   "summary": {
     "analysed": 60,
     "displayed": 0,
     "hidden_hard_reject": 3,
-    "hidden_national_restriction": 2,
-    "hidden_low_score": 55,
+    "hidden_national_restriction": 4,
+    "hidden_low_score": 53,
     "excellent_matches": 0,
     "strong_matches": 0,
     "review_matches": 0,
@@ -15,10 +15,22 @@
     "best_match_today": null
   },
   "hidden_breakdown": {
-    "Low match": 55,
+    "Low match": 53,
     "Internal/restricted recruitment": 3,
-    "National-only": 2
+    "National-only": 4
   },
-  "near_misses": [],
+  "near_misses": [
+    {
+      "title": "Field Coordinator Aden – YEMEN",
+      "score": 29,
+      "reasons": [
+        "+ field coordinator (title)",
+        "+ logistics",
+        "- medical",
+        "- human resources",
+        "+ international recruitment|internationall"
+      ]
+    }
+  ],
   "jobs": []
 }
