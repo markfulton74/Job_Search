@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:53:09.567Z",
+  "generated_at": "2026-12-10T20:50:57.837Z",
   "source": "ReliefWeb API (live) + DeepSeek structured extraction",
   "candidate_profile_loaded": true,
   "summary": {
@@ -10,76 +10,15 @@
     "hidden_low_score": 57,
     "excellent_matches": 0,
     "strong_matches": 0,
-    "review_matches": 0,
-    "average_score": 46,
-    "best_match_today": "CDDU - AFGHANISTAN - Logistics manager (La Chaîne de l'Espoir)"
+    "review_matches": 1,
+    "average_score": 67,
+    "best_match_today": "Supply & Logistics Manager (P-4), FT (12 months), #139588, Bunia, DR of the Congo- WCAR (UN Children's Fund)"
   },
   "hidden_breakdown": {
     "Low match": 57,
     "National-only": 2
   },
   "near_misses": [
-    {
-      "title": "Coordinator, Supply Chain Strategic Partnerships",
-      "score": 30,
-      "reasons": [
-        "+ emergency operations",
-        "+ transport",
-        "+ logistics",
-        "+ supply chain (title)",
-        "+ procurement",
-        "+ fleet",
-        "+ warehousing",
-        "- education"
-      ]
-    },
-    {
-      "title": "Field Operations Manager",
-      "score": 30,
-      "reasons": [
-        "+ operations manager (title)",
-        "+ transport",
-        "+ logistics",
-        "+ supply chain",
-        "+ procurement",
-        "+ fleet",
-        "- finance",
-        "- research"
-      ]
-    },
-    {
-      "title": "SUDAN - LOGISTICS HEAD OF DEPARTMENT (M/F) - KHARTOUM",
-      "score": 28,
-      "reasons": [
-        "+ logistics (title)",
-        "+ procurement",
-        "- medical",
-        "+ international recruitment|internationall"
-      ]
-    },
-    {
-      "title": "HR & Administration Manager (Sudanese Nationals Only)",
-      "score": 23,
-      "reasons": [
-        "+ administration manager (title)",
-        "- finance",
-        "- education",
-        "- human resources",
-        "+ international recruitment|internationall",
-        "+ \\br&r\\b"
-      ]
-    },
-    {
-      "title": "Consultancy for Strengthening Procurement Capacity, Guidelines and Operational Procedures",
-      "score": 17,
-      "reasons": [
-        "+ supply chain manager",
-        "+ logistics",
-        "+ supply chain",
-        "+ procurement (title)",
-        "- legal"
-      ]
-    },
     {
       "title": "Programme Manager for Cairo & Delta Office",
       "score": 15,
@@ -90,29 +29,25 @@
   ],
   "jobs": [
     {
-      "title": "CDDU - AFGHANISTAN - Logistics manager",
-      "org": "La Chaîne de l'Espoir",
-      "country": "Afghanistan",
-      "url": "https://reliefweb.int/job/4241911/cddu-afghanistan-logistics-manager",
-      "posted": "2026-12-09T09:26:10+00:00",
-      "closing": "2026-12-27T00:00:00+00:00",
+      "title": "Supply & Logistics Manager (P-4), FT (12 months), #139588, Bunia, DR of the Congo- WCAR",
+      "org": "UN Children's Fund",
+      "country": "Democratic Republic of the Congo",
+      "url": "https://reliefweb.int/job/4242104/supply-logistics-manager-p-4-ft-12-months-139588-bunia-dr-congo-wcar",
+      "posted": "2026-12-10T08:28:24+00:00",
+      "closing": "2026-12-14T00:00:00+00:00",
       "category": "Logistics/Procurement",
-      "score": 46,
+      "score": 67,
       "verdict": {
-        "label": "Low match",
-        "tier": "skip"
+        "label": "Worth reviewing",
+        "tier": "review"
       },
       "reasons": [
         "+ logistics manager (title)",
         "+ transport",
         "+ logistics (title)",
+        "+ supply chain",
         "+ procurement",
-        "+ fleet",
-        "+ warehousing",
-        "- medical",
-        "- education",
-        "- human resources",
-        "+ \\br&r\\b"
+        "+ warehousing"
       ],
       "warnings": [],
       "job_profile": null
