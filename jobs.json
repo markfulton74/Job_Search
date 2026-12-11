@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-10T20:50:57.837Z",
+  "generated_at": "2026-12-11T21:58:19.007Z",
   "source": "ReliefWeb API (live) + DeepSeek structured extraction",
   "candidate_profile_loaded": true,
   "summary": {
     "analysed": 60,
     "displayed": 1,
     "hidden_hard_reject": 0,
-    "hidden_national_restriction": 2,
-    "hidden_low_score": 57,
+    "hidden_national_restriction": 0,
+    "hidden_low_score": 59,
     "excellent_matches": 0,
     "strong_matches": 0,
     "review_matches": 1,
@@ -15,15 +15,28 @@
     "best_match_today": "Supply & Logistics Manager (P-4), FT (12 months), #139588, Bunia, DR of the Congo- WCAR (UN Children's Fund)"
   },
   "hidden_breakdown": {
-    "Low match": 57,
-    "National-only": 2
+    "Low match": 59
   },
   "near_misses": [
     {
-      "title": "Programme Manager for Cairo & Delta Office",
-      "score": 15,
+      "title": "Supply Chain Officer",
+      "score": 20,
       "reasons": [
-        "+ international recruitment|internationall"
+        "+ logistics",
+        "+ supply chain (title)",
+        "+ procurement",
+        "+ fleet",
+        "- accounting"
+      ]
+    },
+    {
+      "title": "Senior Procurement Specialist and Procurement Specialist - Solomon Islands",
+      "score": 16,
+      "reasons": [
+        "+ logistics",
+        "+ supply chain",
+        "+ procurement (title)",
+        "- finance"
       ]
     }
   ],
