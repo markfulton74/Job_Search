@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-14T22:20:33.616Z",
+  "generated_at": "2026-12-16T01:06:23.910Z",
   "source": "ReliefWeb API (live) + DeepSeek structured extraction",
   "candidate_profile_loaded": true,
   "summary": {
     "analysed": 60,
     "displayed": 1,
-    "hidden_hard_reject": 0,
-    "hidden_national_restriction": 1,
-    "hidden_low_score": 58,
+    "hidden_hard_reject": 3,
+    "hidden_national_restriction": 0,
+    "hidden_low_score": 56,
     "excellent_matches": 0,
     "strong_matches": 0,
     "review_matches": 0,
@@ -15,20 +15,10 @@
     "best_match_today": "Sudan - Logistics Manager - Core Pipeline - Ndjamena (Solidarités International)"
   },
   "hidden_breakdown": {
-    "Low match": 58,
-    "National-only": 1
+    "Low match": 56,
+    "Internal/restricted recruitment": 3
   },
-  "near_misses": [
-    {
-      "title": "Manager Business Processes & Solutions - Supply Chain",
-      "score": 28,
-      "reasons": [
-        "+ logistics",
-        "+ supply chain (title)",
-        "+ procurement"
-      ]
-    }
-  ],
+  "near_misses": [],
   "jobs": [
     {
       "title": "Sudan - Logistics Manager - Core Pipeline - Ndjamena",
