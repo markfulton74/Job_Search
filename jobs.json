@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T16:00:37.207Z",
+  "generated_at": "2026-12-17T11:38:29.306Z",
   "source": "ReliefWeb API (live) + DeepSeek structured extraction",
   "candidate_profile_loaded": true,
   "summary": {
     "analysed": 60,
     "displayed": 0,
-    "hidden_hard_reject": 2,
-    "hidden_national_restriction": 1,
-    "hidden_low_score": 57,
+    "hidden_hard_reject": 4,
+    "hidden_national_restriction": 2,
+    "hidden_low_score": 54,
     "excellent_matches": 0,
     "strong_matches": 0,
     "review_matches": 0,
@@ -15,9 +15,9 @@
     "best_match_today": null
   },
   "hidden_breakdown": {
-    "Low match": 57,
-    "National-only": 1,
-    "Internal/restricted recruitment": 2
+    "Low match": 54,
+    "National-only": 2,
+    "Internal/restricted recruitment": 4
   },
   "near_misses": [],
   "jobs": []
