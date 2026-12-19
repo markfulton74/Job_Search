@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T11:11:26.598Z",
+  "generated_at": "2026-12-19T10:42:33.281Z",
   "source": "ReliefWeb API (live) + DeepSeek structured extraction",
   "candidate_profile_loaded": true,
   "summary": {
     "analysed": 60,
     "displayed": 0,
-    "hidden_hard_reject": 4,
-    "hidden_national_restriction": 2,
-    "hidden_low_score": 54,
+    "hidden_hard_reject": 0,
+    "hidden_national_restriction": 0,
+    "hidden_low_score": 60,
     "excellent_matches": 0,
     "strong_matches": 0,
     "review_matches": 0,
@@ -15,10 +15,24 @@
     "best_match_today": null
   },
   "hidden_breakdown": {
-    "Low match": 54,
-    "National-only": 2,
-    "Internal/restricted recruitment": 4
+    "Low match": 60
   },
-  "near_misses": [],
+  "near_misses": [
+    {
+      "title": "Logistics and Security Coordinator",
+      "score": 38,
+      "reasons": [
+        "+ field coordinator",
+        "+ transport",
+        "+ logistics (title)",
+        "+ supply chain",
+        "+ procurement",
+        "+ fleet",
+        "+ warehousing",
+        "- medical",
+        "+ international recruitment|internationall"
+      ]
+    }
+  ],
   "jobs": []
 }
