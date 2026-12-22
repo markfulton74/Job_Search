@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T12:56:07.174Z",
+  "generated_at": "2026-12-22T12:38:12.708Z",
   "source": "ReliefWeb API (live) + DeepSeek structured extraction",
   "candidate_profile_loaded": true,
   "summary": {
     "analysed": 60,
     "displayed": 0,
-    "hidden_hard_reject": 1,
+    "hidden_hard_reject": 0,
     "hidden_national_restriction": 2,
-    "hidden_low_score": 57,
+    "hidden_low_score": 58,
     "excellent_matches": 0,
     "strong_matches": 0,
     "review_matches": 0,
@@ -15,23 +15,34 @@
     "best_match_today": null
   },
   "hidden_breakdown": {
-    "Low match": 57,
-    "National-only": 2,
-    "Internal/restricted recruitment": 1
+    "Low match": 58,
+    "National-only": 2
   },
   "near_misses": [
     {
-      "title": "Logistics and Security Coordinator",
-      "score": 38,
+      "title": "Logistics and supply officer",
+      "score": 30,
       "reasons": [
-        "+ field coordinator",
-        "+ transport",
+        "+ logistics manager",
         "+ logistics (title)",
-        "+ supply chain",
-        "+ procurement",
-        "+ fleet",
-        "+ warehousing",
-        "- medical",
+        "+ supply chain"
+      ]
+    },
+    {
+      "title": "HR & Administration Manager Cameroon&CAR",
+      "score": 17,
+      "reasons": [
+        "+ administration manager (title)",
+        "- legal",
+        "- education",
+        "- human resources",
+        "+ visa sponsorship"
+      ]
+    },
+    {
+      "title": "Government Liaison Manager-National-Damascus",
+      "score": 15,
+      "reasons": [
         "+ international recruitment|internationall"
       ]
     }
