@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T12:38:12.708Z",
+  "generated_at": "2026-12-23T12:13:12.049Z",
   "source": "ReliefWeb API (live) + DeepSeek structured extraction",
   "candidate_profile_loaded": true,
   "summary": {
     "analysed": 60,
     "displayed": 0,
-    "hidden_hard_reject": 0,
+    "hidden_hard_reject": 2,
     "hidden_national_restriction": 2,
-    "hidden_low_score": 58,
+    "hidden_low_score": 56,
     "excellent_matches": 0,
     "strong_matches": 0,
     "review_matches": 0,
@@ -15,8 +15,9 @@
     "best_match_today": null
   },
   "hidden_breakdown": {
-    "Low match": 58,
-    "National-only": 2
+    "Low match": 56,
+    "National-only": 2,
+    "Internal/restricted recruitment": 2
   },
   "near_misses": [
     {
@@ -37,13 +38,6 @@
         "- education",
         "- human resources",
         "+ visa sponsorship"
-      ]
-    },
-    {
-      "title": "Government Liaison Manager-National-Damascus",
-      "score": 15,
-      "reasons": [
-        "+ international recruitment|internationall"
       ]
     }
   ],
