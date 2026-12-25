@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T12:22:02.283Z",
+  "generated_at": "2026-12-25T12:07:44.563Z",
   "source": "ReliefWeb API (live) + DeepSeek structured extraction",
   "candidate_profile_loaded": true,
   "summary": {
     "analysed": 60,
     "displayed": 2,
-    "hidden_hard_reject": 2,
+    "hidden_hard_reject": 1,
     "hidden_national_restriction": 2,
-    "hidden_low_score": 54,
+    "hidden_low_score": 55,
     "excellent_matches": 0,
     "strong_matches": 0,
     "review_matches": 0,
@@ -15,9 +15,9 @@
     "best_match_today": "Logistics and Procurement Officer (The Day After)"
   },
   "hidden_breakdown": {
-    "Low match": 54,
-    "National-only": 2,
-    "Internal/restricted recruitment": 2
+    "Low match": 55,
+    "Internal/restricted recruitment": 1,
+    "National-only": 2
   },
   "near_misses": [
     {
