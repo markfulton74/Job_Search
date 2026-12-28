@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-27T11:47:41.340Z",
+  "generated_at": "2026-12-28T14:07:50.437Z",
   "source": "ReliefWeb API (live) + DeepSeek structured extraction",
   "candidate_profile_loaded": true,
   "summary": {
     "analysed": 60,
-    "displayed": 2,
-    "hidden_hard_reject": 1,
+    "displayed": 1,
+    "hidden_hard_reject": 2,
     "hidden_national_restriction": 2,
     "hidden_low_score": 55,
     "excellent_matches": 0,
     "strong_matches": 0,
     "review_matches": 0,
-    "average_score": 46,
-    "best_match_today": "Logistics and Procurement Officer (The Day After)"
+    "average_score": 40,
+    "best_match_today": "Supply Chain, Emergency Procurement Manager (World Vision)"
   },
   "hidden_breakdown": {
     "Low match": 55,
-    "Internal/restricted recruitment": 1,
+    "Internal/restricted recruitment": 2,
     "National-only": 2
   },
   "near_misses": [
@@ -37,29 +37,6 @@
     }
   ],
   "jobs": [
-    {
-      "title": "Logistics and Procurement Officer",
-      "org": "The Day After",
-      "country": "Syrian Arab Republic",
-      "url": "https://reliefweb.int/job/4244117/logistics-and-procurement-officer",
-      "posted": "2026-12-22T21:42:40+00:00",
-      "closing": "2026-12-29T00:00:00+00:00",
-      "category": "Logistics/Procurement",
-      "score": 52,
-      "verdict": {
-        "label": "Low match",
-        "tier": "skip"
-      },
-      "reasons": [
-        "+ logistics manager",
-        "+ transport",
-        "+ logistics (title)",
-        "+ supply chain",
-        "+ procurement (title)"
-      ],
-      "warnings": [],
-      "job_profile": null
-    },
     {
       "title": "Supply Chain, Emergency Procurement Manager",
       "org": "World Vision",
